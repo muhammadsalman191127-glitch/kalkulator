@@ -1,0 +1,402 @@
+/* =========================
+   GLOBAL
+========================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    padding:20px;
+
+    background:
+    radial-gradient(circle at top left,#60a5fa 0%,transparent 25%),
+    radial-gradient(circle at bottom right,#818cf8 0%,transparent 25%),
+    linear-gradient(135deg,#f8fafc,#e2e8f0);
+
+    font-family:'Segoe UI',sans-serif;
+}
+/* =========================
+   CONTAINER
+========================= */
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+/* =========================
+   JUDUL
+========================= */
+h1{
+    text-align:center;
+    color:#1e3a8a;
+    margin-bottom:20px;
+    font-size:32px;
+    font-weight:bold;
+    letter-spacing:1px;
+    text-transform:uppercase;
+}
+
+/* =========================
+   CARD
+========================= */
+.card,
+.kesimpulan{
+    background:#fff;
+    border:1px solid #e5e7eb;
+    border-radius:10px;
+    padding:20px;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+    transition:0.3s ease;
+}
+
+/* hover card */
+.card:hover,
+.kesimpulan:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(0,0,0,.12);
+}
+
+/* card input pertama */
+.card:first-of-type{
+    border-left:5px solid #2563eb;
+}
+
+/* =========================
+   INPUT
+========================= */
+input{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    border:1px solid #d1d5db;
+    border-radius:6px;
+    font-size:16px;
+    transition:0.2s;
+}
+
+/* focus input */
+input:focus{
+    outline:none;
+    border:1px solid #2563eb;
+    box-shadow:0 0 8px rgba(37,99,235,0.3);
+}
+
+/* placeholder */
+input::placeholder{
+    color:#9ca3af;
+    font-style:italic;
+}
+
+/* =========================
+   BUTTON
+========================= */
+button{
+    margin-top:15px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+    transition:0.2s;
+    position:relative;
+    overflow:hidden;
+}
+
+/* klik button */
+button:active{
+    transform:scale(0.97);
+}
+
+/* shimmer effect */
+button::after{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-100%;
+    width:100%;
+    height:100%;
+    background:linear-gradient(120deg,transparent,rgba(255,255,255,0.3),transparent);
+    transition:0.4s;
+}
+
+button:hover::after{
+    left:100%;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+/* =========================
+   OUTPUT
+========================= */
+#hasil{
+    margin-top:20px;
+}
+
+/* =========================
+   GRID
+========================= */
+.grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    margin-top:20px;
+}
+
+/* =========================
+   HEADER
+========================= */
+h2{
+    color:#1d4ed8;
+    margin-bottom:15px;
+    font-size:24px;
+    font-weight:bold;
+}
+
+h3{
+    color:#1e40af;
+    margin-top:20px;
+    margin-bottom:10px;
+    font-size:18px;
+}
+
+/* =========================
+   BOX RUMUS
+========================= */
+.rumus{
+    background:#eef4ff;
+    border:1px solid #dbeafe;
+    border-radius:8px;
+    padding:12px;
+    margin-bottom:10px;
+    line-height:1.8;
+}
+
+/* =========================
+   HIJAU
+========================= */
+.hijau{
+    background:#ecfdf5;
+    border:1px solid #bbf7d0;
+    border-left:5px solid #22c55e;
+    padding:15px;
+    border-radius:8px;
+    margin-top:10px;
+}
+
+/* =========================
+   KUNING
+========================= */
+.kuning{
+    background:#fffbeb;
+    border:1px solid #fde68a;
+    border-left:5px solid #f59e0b;
+    padding:15px;
+    border-radius:8px;
+    margin-top:10px;
+}
+
+/* =========================
+   ERROR
+========================= */
+.error{
+    background:#fee2e2;
+    border-left:5px solid #dc2626;
+    color:#b91c1c;
+    padding:15px;
+    border-radius:8px;
+}
+
+/* =========================
+   KESIMPULAN
+========================= */
+.kesimpulan{
+    margin-top:25px;
+}
+
+.kesimpulan h2{
+    text-align:left;
+    color:#1d4ed8;
+}
+
+/* =========================
+   TABLE
+========================= */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px;
+}
+
+th{
+    background:#dbeafe;
+    color:#1e3a8a;
+    padding:12px;
+    border:1px solid #cbd5e1;
+}
+
+td{
+    padding:12px;
+    border:1px solid #cbd5e1;
+    text-align:center;
+}
+
+/* =========================
+   HR
+========================= */
+hr{
+    margin:15px 0;
+    border:none;
+    border-top:1px dashed #d1d5db;
+}
+
+/* =========================
+   CANVAS (GRAFIK)
+========================= */
+canvas{
+    background:#fff;
+    border:1px solid #d1d5db;
+    border-radius:10px;
+    margin-top:15px;
+    transition:0.3s ease;
+}
+
+canvas:hover{
+    transform:scale(1.01);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media(max-width:768px){
+
+    .grid{
+        grid-template-columns:1fr;
+    }
+
+    h1{
+        font-size:24px;
+    }
+
+    h2{
+        font-size:20px;
+    }
+}
+/* =========================
+   ✨ MODERN UI UPGRADE PACK
+========================= */
+
+/* background lebih hidup tapi tetap soft */
+
+
+/* =========================
+   FLOATING ANIMATION CARD
+========================= */
+@keyframes floatCard{
+    0%{transform:translateY(0px);}
+    50%{transform:translateY(-5px);}
+    100%{transform:translateY(0px);}
+}
+
+.card:hover,
+.kesimpulan:hover{
+    animation: floatCard 2s ease infinite;
+}
+
+/* =========================
+   SMOOTH FADE IN PAGE
+========================= */
+.container{
+    animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(10px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* =========================
+   TITLE GRADIENT TEXT
+========================= */
+h1{
+    background: linear-gradient(90deg,#1e3a8a,#2563eb,#60a5fa);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+/* =========================
+   BUTTON GLOW PREMIUM
+========================= */
+button{
+    box-shadow:0 6px 15px rgba(37,99,235,0.25);
+}
+
+button:hover{
+    box-shadow:0 10px 25px rgba(37,99,235,0.4);
+}
+
+/* =========================
+   INPUT PREMIUM FOCUS
+========================= */
+input:focus{
+    transform:scale(1.01);
+    transition:0.2s;
+}
+
+/* =========================
+   CARD BORDER GRADIENT
+========================= */
+.card,
+.kesimpulan{
+    position:relative;
+    overflow:hidden;
+}
+
+/* garis atas animasi */
+.card::before,
+.kesimpulan::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    height:4px;
+    width:100%;
+    background:linear-gradient(90deg,#3b82f6,#22c55e,#f59e0b,#ef4444);
+}
+
+/* =========================
+   RUMUS LEBIH INTERAKTIF
+========================= */
+.rumus{
+    transition:0.25s;
+}
+
+.rumus:hover{
+    transform:scale(1.02);
+    background:#eaf0ff;
+}
+
+/* =========================
+   CANVAS GLOW (GRAFIK)
+========================= */
+canvas{
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+canvas:hover{
+    box-shadow:0 12px 30px rgba(0,0,0,0.15);
+}

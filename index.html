@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kalkulator Maksimum & Minimum</title>
+
+<link rel="stylesheet" href="assets/css/kalkulator.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>KALKULATOR MAKSIMUM DAN MINIMUM</h1>
+
+    <div class="card">
+        <h3>Masukkan Fungsi Kuadrat</h3>
+
+        <p>Contoh:</p>
+        <p>
+            x²-4x+3<br>
+            2x²+5x-7<br>
+            -3x²+6x+9
+        </p>
+
+        <input type="text" id="fungsi" placeholder="Contoh: x²-4x+3">
+
+        <button onclick="hitung()">Hitung</button>
+
+    </div>
+
+    <div id="hasil"></div>
+
+    <!-- GRAFIK -->
+    <div class="card" id="grafikCard" style="display:none;">
+        <h3>Grafik Fungsi Kuadrat</h3>
+        <canvas id="grafik" width="500" height="300"></canvas>
+    </div>
+
+</div>
+
+<script src="assets/js/kalkulator.js"></script>
+
+</body>
+</html>
